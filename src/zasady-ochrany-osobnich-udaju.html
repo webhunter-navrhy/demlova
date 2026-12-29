@@ -1,0 +1,17 @@
+{% extends "_base.html" %}
+{% set titulek = 'Zásady ochrany osobních údajů – Carmen Demlová' %}
+{% set popis = 'Jak Carmen Demlová nakládá s údaji z poptávkového formuláře.' %}
+{% set cesta = 'zasady-ochrany-osobnich-udaju/' %}
+{% block obsah %}
+<section class="sekce text"><div class="wrap">
+  <h1>Zásady ochrany osobních údajů</h1>
+  <p>Údaje z poptávkového formuláře zpracovává Carmen Demlová, <a href="mailto:{{ site.kontakt.email }}">{{ site.kontakt.email }}</a>.</p>
+  <h2>Co a proč zpracovávám</h2>
+  <p>Jméno, telefon, e-mail a informace o nemovitosti, které do formuláře vyplníte. Používám je jen k tomu, abych vám odpověděla na poptávku a domluvila s vámi zakázku.</p>
+  <h2>Jak dlouho</h2>
+  <p>Po dobu, kdy spolu poptávku řešíme. U uskutečněných zakázek tak dlouho, jak to vyžadují účetní a daňové předpisy.</p>
+  <h2>Vaše práva</h2>
+  <p>Můžete požádat o přístup ke svým údajům, jejich opravu nebo výmaz, případně vznést námitku. Napište mi na uvedený e-mail. Obrátit se můžete také na Úřad pro ochranu osobních údajů.</p>
+  <p><a href="{{ url('') }}">Zpět na úvod</a></p>
+</div></section>
+{% endblock %}

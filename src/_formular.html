@@ -1,0 +1,18 @@
+<form class="formular" method="post" data-endpoint="{{ site.formular.endpoint }}" data-demo="{{ 1 if site.formular.demo or not site.formular.endpoint else 0 }}">
+  <label>Jméno a příjmení * <input name="jmeno" autocomplete="name" required></label>
+  <label>Telefon * <input name="telefon" type="tel" autocomplete="tel" required></label>
+  <label>E-mail <input name="email" type="email" autocomplete="email"></label>
+  <label>Lokalita nemovitosti <input name="lokalita"></label>
+  <label>Typ nemovitosti <select name="typ"><option value="">Vyberte</option><option>Byt</option><option>Dům</option><option>Pozemek</option><option>Komerční prostor</option></select></label>
+  <label>Velikost nemovitosti <input name="velikost" placeholder="m² / dispozice"></label>
+  <label>Stav nemovitosti <select name="stav"><option value="">Vyberte</option><option>Novostavba</option><option>Po rekonstrukci</option><option>Původní stav</option></select></label>
+  <label>Účel prezentace <select name="ucel"><option value="">Vyberte</option><option>Prodej</option><option>Pronájem</option><option>Ubytování</option></select></label>
+  <fieldset class="cele"><legend>O jaké služby máte zájem?</legend>
+    {% for s in ['Profesionální fotografie', 'Dynamická videa', 'Home staging', 'Dron a infografika', 'AI vizualizace', 'Potřebuji poradit'] %}<label class="volba"><input type="checkbox" name="sluzby" value="{{ s }}"><span>{{ s }}</span></label>
+    {% endfor %}</fieldset>
+  <label class="cele">Doplňující informace <textarea name="zprava" rows="4"></textarea></label>
+  <div class="past" aria-hidden="true"><label>Nevyplňovat <input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+  <input type="hidden" name="_subject" value="{{ site.formular.predmet }}">
+  <div class="cele odeslani"><button type="submit" class="tlacitko">Odeslat poptávku</button> <span>* Povinné údaje</span></div>
+  <p class="formular-stav cele" role="status" aria-live="polite"></p>
+</form>

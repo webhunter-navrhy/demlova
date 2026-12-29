@@ -1,0 +1,113 @@
+{% extends "_base.html" %}
+{% import "_makra.html" as m %}
+{% set titulek = 'Carmen Demlová – realitní fotografka Ostrava' %}
+{% set cesta = '' %}
+{% set je_uvod = true %}
+{% set t = data.texty %}{% set g = data.galerie %}
+{% block obsah %}
+{% set t = data.texty %}{% set g = data.galerie %}
+{% set hs = '(min-width: 1000px) 18vw, 46vw' %}
+<section class="hero" id="home"><div class="wrap">
+  <div class="hero-text">
+    <p class="hero-nad">{{ t.hero.nad }}</p>
+    <h1>{{ t.hero.lehce }} <strong>{{ t.hero.tucne }}</strong></h1>
+    <p>{{ t.hero.text }}</p>
+    <p class="tlacitka"><a class="tlacitko" href="#kontakt">Napište mi</a> <a class="tlacitko obrys" href="#galerie">Prohlédnout galerii</a></p>
+  </div>
+  <div class="kolaz">
+    <div>{{ img('hero-dum.jpg', 'Moderní rodinný dům', hs) }}{{ m.smycka('hero-vratimov', 'Ukázka videa z Vratimova', 'hned k-video') }}</div>
+    <div>{{ m.smycka('hero-rdpiste', 'Ukázka videa rodinného domu', 'hned k-video') }}{{ img('hero-kuchyn.jpg', 'Kuchyň nafocená pro realitní inzerát', hs) }}</div>
+    <div>{{ img('hero-ostruvek.jpg', 'Kuchyň s ostrůvkem', hs) }}{{ img('hero-loft.jpg', 'Loftový byt', '(min-width: 1000px) 18vw, (min-width: 721px) 46vw, 92vw', 'k-hlavni') }}{{ img('hero-koupelna.jpg', 'Koupelna', hs) }}{{ img('hero-mesto.jpg', 'Město z výšky', '(min-width: 1000px) 18vw, (min-width: 721px) 46vw, 92vw', 'k-konec') }}</div>
+  </div>
+</div></section>
+
+<section class="sekce sluzby" id="sluzby"><div class="wrap">
+  <h2>Služby</h2>
+  <ul role="list">{% for s in data.sluzby %}
+    <li><h3>{{ s.nazev }}</h3>
+      <div><p>{{ s.popis }}</p><a class="odkaz" href="{{ s.href }}">{{ s.odkaz }}</a></div>
+      <div class="ukazka">{% if s.video is defined %}{{ m.smycka(s.video, s.alt) }}{% else %}{{ img(s.foto, s.alt, '(min-width: 800px) 380px, 92vw') }}{% endif %}</div></li>{% endfor %}
+  </ul>
+</div></section>
+
+<section class="sekce tmava videa" id="videa"><div class="wrap">
+  <div class="videa-uvod"><h2>Videa, která vás <strong>odliší.</strong></h2><p>{{ t.videa.text }}</p></div>
+  <div class="videa-telo">
+    <div class="smycky" tabindex="0" role="group" aria-label="Ukázky videí">{% for v in t.videa.smycky %}<figure>{{ m.smycka(v[0], v[1]) }}<figcaption>{{ v[1] }}</figcaption></figure>{% endfor %}</div>
+    <dl>{% for b in t.videa.body %}<div><dt>{{ b[0] }}</dt><dd>{{ b[1] }}</dd></div>{% endfor %}</dl>
+  </div>
+</div></section>
+
+<section class="sekce bezova format" id="format"><div class="wrap">
+  <header><p class="format-nad">Vertikální vs. klasická videa</p><h2>Proč dnes fungují <strong>vertikální videa</strong> lépe?</h2><p>{{ t.format.text }}</p></header>
+  <div class="srovnani" data-rezim="vyska">
+    <div class="sl-plus"><h3>Na výšku</h3><ul>{% for p in t.format.plus %}<li>{{ p|safe }}</li>{% endfor %}</ul></div>
+    <div class="telefon-blok">
+      <div class="prepinac" role="group" aria-label="Formát videa v telefonu"><button type="button" data-rezim="vyska" aria-pressed="true">Na výšku</button><button type="button" data-rezim="sirka" aria-pressed="false">Na šířku</button></div>
+      <div class="telefon"><div class="displej">{% for v in t.format.telefon %}<div class="snimek{% if loop.first %} je{% endif %}" data-cele="{{ asset('video/' ~ v[0] ~ '-cele.mp4') }}" data-nazev="{{ v[1] }}">{{ m.smycka(v[0], v[1]) }}</div>{% endfor %}</div></div>
+      <div class="ovladani"><button type="button" class="sipka" data-krok="-1" aria-label="Předchozí video"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button>
+        <p aria-live="polite"><span class="nazev-videa">{{ t.format.telefon[0][1] }}</span> <span class="tecky" aria-hidden="true">{% for v in t.format.telefon %}<i{% if loop.first %} class="je"{% endif %}></i>{% endfor %}</span></p>
+        <button type="button" class="sipka" data-krok="1" aria-label="Další video"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button></div>
+      <button type="button" class="odkaz cele-video">Přehrát celé se zvukem</button>
+    </div>
+    <div class="sl-minus"><h3>Klasické video často:</h3><ul>{% for p in t.format.minus %}<li>{{ p }}</li>{% endfor %}</ul></div>
+  </div>
+</div></section>
+
+<section class="sekce galerie" id="galerie"><div class="wrap">
+  <div class="galerie-uvod"><h2>Galerie</h2>
+  <nav aria-label="Části galerie">{% for k, h in [('fotografie', '#fotografie'), ('dron', '#dron'), ('staging', '#home-staging'), ('ai', '#vizualizace'), ('airbnb', '#airbnb')] %}<a href="{{ h }}">{{ t.galerie[k][0] }}</a>{% endfor %}</nav></div>
+  <div class="cast" id="fotografie"><div class="cast-nadpis"><h3>{{ t.galerie.fotografie[0] }}</h3><p>{{ t.galerie.fotografie[1] }}</p></div>{{ m.rady(g.fotografie) }}</div>
+</div></section>
+<section class="sekce tmava galerie" id="dron"><div class="wrap">
+  <div class="cast-nadpis"><h3>{{ t.galerie.dron[0] }}</h3></div>{{ m.rady(g.dron) }}
+</div></section>
+<section class="sekce bezova galerie" id="home-staging"><div class="wrap">
+  <div class="cast-nadpis"><h3>{{ t.galerie.staging[0] }}</h3><p>{{ t.galerie.staging[1] }}</p></div>{{ m.rady(g.staging) }}
+</div></section>
+<section class="sekce galerie" id="vizualizace"><div class="wrap">
+  <div class="cast-nadpis"><h3>{{ t.galerie.ai[0] }}</h3><p>{{ t.galerie.ai[1] }}</p></div>
+  <div class="pary album" tabindex="0" role="group" aria-label="Srovnání před a po">{% for p in g.pary %}{% set sz = '(min-width: 800px) ' ~ ('47vw' if loop.index < 3 else '31vw') ~ ', 84vw' %}
+    <figure><a class="foto" href="{{ img_url(p.pred, 1920) }}">{{ img(p.pred, p.co ~ ' – původní stav', sz) }}<span>Původní stav</span></a><a class="foto" href="{{ img_url(p.po, 1920) }}">{{ img(p.po, p.co ~ ' – vizualizace', sz) }}</a><figcaption><b>{{ p.co }}</b> {{ p.typ }}</figcaption></figure>{% endfor %}
+  </div>
+</div></section>
+<section class="sekce bezova galerie" id="airbnb"><div class="wrap">
+  <div class="cast-nadpis"><h3>{{ t.galerie.airbnb[0] }}</h3><p>{{ t.galerie.airbnb[1] }}</p></div>{{ m.rady(g.airbnb) }}
+</div></section>
+
+<section class="sekce prodej" id="prodej"><div class="wrap">
+  <div class="prodej-text"><h2>Prodej nemovitostí</h2><p class="uvod">{{ t.prodej.uvod }}</p>
+    <dl>{% for b in t.prodej.body %}<div><dt>{{ b[0] }}</dt><dd>{{ b[1] }}</dd></div>{% endfor %}</dl>
+    <p>{{ t.prodej.cena }}</p></div>
+  <aside><h3>Vše v jednom <strong>s Janem Demelem</strong></h3><p>{{ t.prodej.balik }}</p>
+    <p class="demel"><b>Jan Demel</b><br>Realitní makléř Ostrava a okolí</p>
+    <p class="demel-odkazy"><a href="https://jandemelreality.cz/" rel="noopener">jandemelreality.cz</a> <a href="mailto:jan.demel@qara.cz">jan.demel@qara.cz</a> <a href="https://www.instagram.com/jan_demel_realitni_makler/" rel="noopener">Instagram</a></p></aside>
+</div></section>
+
+<section class="sekce bezova spoluprace" id="spoluprace"><div class="wrap">
+  <h2>Jak probíhá spolupráce? <strong>Stačí tři kroky.</strong></h2>
+  <ol role="list">{% for k in t.kroky %}<li style="flex-grow:{{ k[4] }}" class="{{ 'sirka' if k[4] > 1 else 'vyska' }}">{{ img(k[2], k[3], '(min-width: 800px) ' ~ (k[4] / 2.834 * 92)|int ~ 'vw, 92vw') }}<div><h3>{{ loop.index }}. {{ k[0] }}</h3><p>{{ k[1] }}</p></div></li>{% endfor %}</ol>
+  <p><a class="tlacitko" href="#kontakt">Napište mi o vašem projektu</a></p>
+</div></section>
+
+<section class="sekce omne" id="o-mne"><div class="wrap">
+  <div class="portret"><img src="{{ asset('carmen-portret.webp') }}" width="760" height="1362" alt="Carmen Demlová" loading="lazy"></div>
+  <div class="omne-text"><h2><strong>Carmen Demlová</strong> – realitní fotografka v Ostravě a okolí</h2>
+    {% for o in t.omne %}<p>{{ o }}</p>{% if loop.index == 3 %}<div class="rada n2">{{ m.foto(['carmen-poust.jpg', 0.667, 'Carmen Demlová v uniformě letecké společnosti v poušti'], '(min-width: 1000px) 340px, 46vw') }}{{ m.foto(['carmen-tenis.jpg', 0.667, 'Tenisový kurt v Abú Dhabí'], '(min-width: 1000px) 340px, 46vw') }}</div>{% endif %}{% endfor %}
+  </div>
+</div></section>
+
+<section class="sekce tmava reference" id="reference"><div class="wrap">
+  <div class="reference-uvod"><h2>Reference</h2><p><strong>5,0</strong> hodnocení na Googlu</p></div>
+  <div class="citace">{% for r in data.reference %}<blockquote><p>{{ r.text }}</p><footer>{{ r.jmeno }}</footer></blockquote>{% endfor %}</div>
+  <p><a class="tlacitko obrys" href="https://maps.app.goo.gl/L5wGYGJBYfKuF4Bn6" rel="noopener">Zobrazit všechny recenze na Googlu</a></p>
+</div></section>
+
+<section class="sekce kontakt" id="kontakt"><div class="wrap">
+  <div class="kontakt-text"><h2>Napište mi</h2><p>Máte v plánu focení, natáčení videa, dronové záběry, home staging nebo jiný projekt? Pojďme společně probrat vaše představy.</p>
+    <p class="kontakt-odkazy"><a href="tel:{{ site.kontakt.telefon|replace(' ', '') }}">{{ site.kontakt.telefon }}</a><a href="mailto:{{ site.kontakt.email }}">{{ site.kontakt.email }}</a><a href="{{ site.sameas[0] }}" rel="noopener">Instagram @carmen_realitni_fotografka</a><span>Facebook: Carmen realitní fotografka</span></p>
+    {{ img('carmen-kuchyn.jpg', 'Carmen Demlová s fotoaparátem v kuchyni', '(min-width: 1000px) 420px, 92vw') }}</div>
+  {% include "_formular.html" %}
+</div></section>
+<dialog class="prohlizec" aria-label="Prohlížeč"><button type="button" class="zavrit" aria-label="Zavřít">Zavřít</button><button type="button" class="sipka zpet" aria-label="Předchozí"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button><div class="platno"></div><button type="button" class="sipka dal" aria-label="Další"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button><p class="popisek"></p></dialog>
+{% endblock %}

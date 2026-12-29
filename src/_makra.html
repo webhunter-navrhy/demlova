@@ -1,0 +1,10 @@
+{% macro smycka(v, popis, cls='') %}<div class="smycka {{ cls }}" data-smycka>
+<video muted loop playsinline preload="none" width="504" height="896" {% if 'hned' in cls %}poster="{{ asset('video/' ~ v ~ '.webp') }}"{% else %}data-poster="{{ asset('video/' ~ v ~ '.webp') }}"{% endif %} aria-label="{{ popis }}"><source src="{{ asset('video/' ~ v ~ '.mp4') }}" type="video/mp4"></video>
+<button type="button" class="pauza" aria-label="Pozastavit video: {{ popis }}" data-popis="{{ popis }}"><span aria-hidden="true"></span></button>
+</div>{% endmacro %}
+
+{% macro foto(f, sizes) %}<a class="foto" href="{{ img_url(f[0], 1920) }}" style="flex-grow:{{ f[1] }}">{{ img(f[0], f[2], sizes) }}</a>{% endmacro %}
+
+{% macro rady(skupina) %}<div class="album">{% for r in skupina %}{% set soucet = r|sum(attribute=1) %}
+<div class="rada n{{ r|length }}">{% for f in r %}{{ foto(f, '(min-width: 1440px) ' ~ (f[1] / soucet * 1344)|int ~ 'px, (min-width: 720px) ' ~ (f[1] / soucet * 94)|int ~ 'vw, 92vw') }}{% endfor %}</div>{% endfor %}
+</div>{% endmacro %}

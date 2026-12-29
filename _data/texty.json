@@ -1,0 +1,147 @@
+{
+ "hero": {
+  "nad": "Realitní fotografie & videoprodukce",
+  "lehce": "Víc než fotografie.",
+  "tucne": "Vizuální prezentace, která prodává.",
+  "text": "Profesionální fotografie, dynamická videa, dronové záběry, home staging a AI vizualizace. Vše na jednom místě pro realitní makléře, majitele nemovitostí, developery i provozovatele hotelů a Airbnb."
+ },
+ "videa": {
+  "text": "Promyšlené záběry, dynamický střih a kreativní grafické efekty. Žádné univerzální šablony, ale videa přizpůsobená každé nemovitosti.",
+  "body": [
+   [
+    "Ideální pro sociální sítě",
+    "Vertikální videa (Reels, Shorts) mají vyšší dosah a dokážou oslovit širší publikum."
+   ],
+   [
+    "Rozhodujících 5 vteřin",
+    "Dnes máte jen pár vteřin na to, abyste diváka zaujali. Poutavý úvod (silný hook) rozhoduje, zda zůstane."
+   ],
+   [
+    "Pozornost až do konce",
+    "Poutavý střih a svižné tempo motivují diváky sledovat video až do konce."
+   ],
+   [
+    "Od zhlédnutí k prohlídce",
+    "Cílem není jen získat zhlédnutí, ale proměnit pozornost diváků v konkrétní zájem o prohlídku."
+   ]
+  ],
+  "smycky": [
+   [
+    "rychvald",
+    "Rodinný dům, Rychvald"
+   ],
+   [
+    "rdpiste",
+    "Rodinný dům s bazénem"
+   ],
+   [
+    "dubina",
+    "Byt, Ostrava-Dubina"
+   ]
+  ]
+ },
+ "format": {
+  "text": "Lidé dnes sledují obsah hlavně na mobilu. Krátká, dynamická a vertikální videa jsou přirozenější, zabírají celý displej a udrží pozornost výrazně déle než klasické horizontální prohlídky.",
+  "plus": [
+   "<b>Upoutání pozornosti</b> během prvních sekund.",
+   "<b>Větší dosah</b> na sociálních sítích.",
+   "<b>Rychlé tempo</b>, které ukáže jen to nejzajímavější.",
+   "<b>Dynamický střih</b> – hudba, efekty, titulky a zvýraznění klíčových benefitů nemovitosti.",
+   "<b>Oslovení nových lidí</b>, kteří nemovitost nehledají jen na realitních portálech."
+  ],
+  "minus": [
+   "Nedokáže okamžitě upoutat pozornost",
+   "Působí méně dynamicky",
+   "Hůře se sleduje na mobilním telefonu",
+   "Má nižší dosah na sociálních sítích"
+  ],
+  "telefon": [
+   [
+    "tyrsova",
+    "Byt, Tyršova"
+   ],
+   [
+    "karvina",
+    "Karviná"
+   ]
+  ]
+ },
+ "kroky": [
+  [
+   "Vyplňte kontaktní formulář",
+   "Napište mi pár informací o nemovitosti – o jaký typ se jedná, kde se nachází, jak je velká, zda je obývaná či prázdná a jaké služby vás zajímají.",
+   "dum-kvetiny.jpg",
+   "Bílý rodinný dům se zahradou",
+   1.5
+  ],
+  [
+   "Domluvíme si podrobnosti",
+   "Telefonicky probereme vaše představy, doporučím vhodné služby, vysvětlím ceny a poradím, jak nemovitost připravit před focením.",
+   "carmen-staging.jpg",
+   "Carmen Demlová u auta s nákupem na home staging",
+   0.667
+  ],
+  [
+   "Den focení a natáčení",
+   "V domluveném termínu se setkáme na místě, doladíme poslední detaily a následně proběhne focení a natáčení nemovitosti.",
+   "carmen-stativ.jpg",
+   "Carmen Demlová při focení interiéru se stativem",
+   0.667
+  ]
+ ],
+ "prodej": {
+  "uvod": "Prodáváte byt nebo dům sami a zvažujete, co všechno pro něj udělat? Kupující se rozhoduje podle toho, co uvidí v inzerátu. Tohle by v něm nemělo chybět.",
+  "body": [
+   [
+    "Příprava prostoru",
+    "Úklid, drobné opravy a home staging. Zařízený byt doplníme o textil a dekorace, prázdný ukáže virtuální home staging."
+   ],
+   [
+    "Fotografie",
+    "Interiér, exteriér a detaily za dobrého světla. Cena se odvíjí hlavně od velikosti nemovitosti."
+   ],
+   [
+    "Video na výšku",
+    "Krátká prohlídka pro telefon a sociální sítě. Záleží na délce, počtu záběrů a grafice."
+   ],
+   [
+    "Dron a infografika",
+    "Dává smysl u domů a pozemků: ukáže výměru, sousedství i okolí."
+   ]
+  ],
+  "cena": "Co z toho se u vaší nemovitosti vyplatí a kolik to bude stát, vám řeknu předem.",
+  "balik": "Nechcete řešit prodej sami? Spolupracuji s manželem Janem Demelem, zkušeným realitním makléřem s vlastní realitní kanceláří. Postará se o celý prodej a moje služby už jsou součástí balíčku, neplatíte je zvlášť."
+ },
+ "omne": [
+  "Ahoj! Jsem Carmen Demlová, realitní fotografka specializující se na profesionální vizuální prezentaci nemovitostí v Ostravě a Moravskoslezském kraji. Realitním makléřům, majitelům nemovitostí, developerům a provozovatelům Airbnb, hotelů a penzionů nabízím profesionální fotografie, dynamické videoprohlídky, focení a natáčení dronem, home staging a AI vizualizace.",
+  "Už v prvním ročníku vysoké školy jsem si uvědomila, že svět je příliš zajímavý na to, abych zůstala na jednom místě. Každé letní prázdniny jsem proto využila k práci v zahraničí, v Řecku a USA.",
+  "Po dokončení magisterského studia v oblasti mezinárodních vztahů, obchodu a ekonomie v Bukurešti jsem se rozhodla vydat úplně jiným směrem. Nastoupila jsem jako palubní průvodčí k letecké společnosti Etihad Airways a téměř sedm let žila v Abú Dhabí. Právě tam jsme se poznali s mým manželem, Janem Demelem, a po přestěhování do Ostravy jsme se společně vydali do světa realit – on jako realitní makléř, já jako fotografka.",
+  "Moje cesta k realitní fotografii začala už v Emirátech focením luxusních apartmánů a hotelů v Abú Dhabí a Dubaji. Dnes působím jako realitní fotografka v Ostravě a Moravskoslezském kraji a specializuji se na profesionální fotografování nemovitostí, focení a natáčení dronem, dynamické videoprohlídky, home staging a AI vizualizace.",
+  "Díky každodenní spolupráci s realitními makléři vnímám prezentaci nemovitostí nejen z kreativního, ale i z obchodního hlediska. Rozumím potřebám makléřů, očekáváním potenciálních kupujících i tomu, jak důležitou roli hraje kvalitní vizuální prezentace při prodeji nemovitosti.",
+  "Ať už jste realitní makléř, prodáváte vlastní byt či rodinný dům bez realitní kanceláře, nebo chcete zvýšit atraktivitu svého Airbnb, hotelu či penzionu, mým cílem je vytvořit prezentaci, která zaujme, odliší vaši nemovitost od konkurence a podpoří její prodej či pronájem.",
+  "Na své práci mám ráda především kreativitu, interiérový design a cit pro detail. Nejvíce mě dnes baví vymýšlet originální koncepty videoprohlídek a hledat nové způsoby, jak vyzdvihnout jedinečnost každé nemovitosti. Každý prostor je jiný, a proto si zaslouží individuální přístup, nikoliv univerzální šablonu.",
+  "Ve volném čase ráda vařím a objevuji nové světové kuchyně. Nechybí ani sport, aktivně se věnuji tenisu a pasivně fotbalu. Fandím Manchesteru City a Baníku Ostrava, ať už přímo na stadionu, nebo z pohodlí gauče před televizí. A v příštím životě bych chtěla být kočkou. Ideálně jednou z těch našich, ty se totiž mají až podezřele dobře."
+ ],
+ "galerie": {
+  "fotografie": [
+   "Profesionální fotografie",
+   "Interiéry | Exteriéry | Komerční prostory"
+  ],
+  "dron": [
+   "Dronové záběry a infografika",
+   ""
+  ],
+  "staging": [
+   "Home staging",
+   "Styling interiéru | Maximální atraktivita | Útulnější prostor"
+  ],
+  "ai": [
+   "AI vizualizace a virtuální home staging",
+   "Vizualizace rekonstrukce | Virtuální nábytek | Před a po"
+  ],
+  "airbnb": [
+   "Fotografie pro Airbnb, hotely a penziony",
+   "Interiéry | Exteriéry | Detaily"
+  ]
+ }
+}

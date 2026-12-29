@@ -1,0 +1,15 @@
+dist/
+.cache/
+qa/
+__pycache__/
+_research/
+_snimky/
+kolaz_*.png
+*.bak*
+brief.json
+koncept.md
+review.json
+qa.json
+.review_kola.json
+README.md
+foto/
