@@ -120,6 +120,7 @@ dt { font-weight: 700; font-size: 1.12rem; line-height: 1.35; margin-bottom: .35
 .cast-nadpis h3 { font-weight: 700; }
 .album:not(.pary) { display: grid; gap: var(--mezera); }
 .rada { display: flex; gap: var(--mezera); }
+.album-vice { display: none; }
 .foto { flex: 1 1 0; min-width: 0; display: block; position: relative; overflow: hidden; cursor: zoom-in; }
 .foto img { width: 100%; transition: opacity .25s; }
 .foto:hover img { opacity: .88; }
@@ -153,8 +154,8 @@ dt { font-weight: 700; font-size: 1.12rem; line-height: 1.35; margin-bottom: .35
 
 /* o mně */
 .omne .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(2.5rem, 6vw, 6rem); align-items: start; }
-.portret { position: sticky; top: 6.5rem; background: var(--bezova); padding: 2rem 2rem 0; height: min(46rem, calc(100vh - 8.5rem)); display: grid; justify-items: center; align-items: end; overflow: hidden; }
-.portret img { height: 100%; width: auto; min-height: 0; object-fit: contain; object-position: bottom; }
+.portret { position: sticky; top: 6.5rem; background: var(--zelena); height: min(50rem, calc(100vh - 8.5rem)); overflow: hidden; }
+.portret img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
 .omne-text { display: grid; gap: 1.35rem; max-width: 44rem; }
 .omne-text h2 { font-size: clamp(1.9rem, 1.4rem + 1.9vw, 3.1rem); margin-bottom: .8rem; }
 .omne-text h2 strong { display: inline; }
@@ -227,8 +228,8 @@ dt { font-weight: 700; font-size: 1.12rem; line-height: 1.35; margin-bottom: .35
   .videa-uvod, .videa-telo, .omne .wrap, .kontakt .wrap, .citace { grid-template-columns: 1fr; }
   .citace blockquote:first-child { grid-row: auto; }
   .videa dl { grid-template-columns: 1fr 1fr; }
-  .portret { position: static; height: auto; padding: 1.5rem 1.5rem 0; }
-  .portret img { height: min(34rem, 120vw); }
+  .portret { position: static; height: auto; }
+  .portret img { height: auto; max-height: 44rem; aspect-ratio: 4 / 5; }
   .kontakt-text img { display: none; }
 }
 @media (max-width: 720px) {
@@ -258,3 +259,9 @@ dt { font-weight: 700; font-size: 1.12rem; line-height: 1.35; margin-bottom: .35
   .prohlizec .sipka { top: auto; bottom: 3rem; translate: none; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+
+/* dlouhé galerie na telefonu: prvních pár řad, zbytek na klepnutí */
+@media (max-width: 720px) {
+  .album.zkracene .rada:nth-child(n+5) { display: none; }
+  .album.zkracene .album-vice { display: block; margin-top: .6rem; justify-self: start; }
+}

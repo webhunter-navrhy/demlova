@@ -6,5 +6,6 @@
 {% macro foto(f, sizes) %}<a class="foto" href="{{ img_url(f[0], 1920) }}" style="flex-grow:{{ f[1] }}">{{ img(f[0], f[2], sizes) }}</a>{% endmacro %}
 
 {% macro rady(skupina) %}<div class="album">{% for r in skupina %}{% set soucet = r|sum(attribute=1) %}
-<div class="rada n{{ r|length }}">{% for f in r %}{{ foto(f, '(min-width: 1440px) ' ~ (f[1] / soucet * 1344)|int ~ 'px, (min-width: 720px) ' ~ (f[1] / soucet * 94)|int ~ 'vw, 92vw') }}{% endfor %}</div>{% endfor %}
+<div class="rada n{{ r|length }}">{% for f in r %}{{ foto(f, '(min-width: 1440px) ' ~ (f[1] / soucet * 1344)|int ~ 'px, (min-width: 720px) ' ~ (f[1] / soucet * 94)|int ~ 'vw, 92vw') }}{% endfor %}</div>{% endfor %}{% if skupina|length > 6 %}
+<button type="button" class="tlacitko album-vice">Zobrazit všech {{ skupina|sum(start=[])|length }} fotografií</button>{% endif %}
 </div>{% endmacro %}

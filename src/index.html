@@ -15,7 +15,7 @@
     <p class="tlacitka"><a class="tlacitko" href="#kontakt">Napište mi</a> <a class="tlacitko obrys" href="#galerie">Prohlédnout galerii</a></p>
   </div>
   <div class="kolaz">
-    <div>{{ img('hero-dum.jpg', 'Moderní rodinný dům', hs) }}{{ m.smycka('hero-vratimov', 'Ukázka videa z Vratimova', 'hned k-video') }}</div>
+    <div>{{ img('hero-dum.jpg', 'Moderní rodinný dům', hs) }}{{ m.smycka('hero-vresina', 'Ukázka videa rodinného domu ve Vřesině', 'hned k-video') }}</div>
     <div>{{ m.smycka('hero-rdpiste', 'Ukázka videa rodinného domu', 'hned k-video') }}{{ img('hero-kuchyn.jpg', 'Kuchyň nafocená pro realitní inzerát', hs) }}</div>
     <div>{{ img('hero-ostruvek.jpg', 'Kuchyň s ostrůvkem', hs) }}{{ img('hero-loft.jpg', 'Loftový byt', '(min-width: 1000px) 18vw, (min-width: 721px) 46vw, 92vw', 'k-hlavni') }}{{ img('hero-koupelna.jpg', 'Koupelna', hs) }}{{ img('hero-mesto.jpg', 'Město z výšky', '(min-width: 1000px) 18vw, (min-width: 721px) 46vw, 92vw', 'k-konec') }}</div>
   </div>
@@ -91,7 +91,7 @@
 </div></section>
 
 <section class="sekce omne" id="o-mne"><div class="wrap">
-  <div class="portret"><img src="{{ asset('carmen-portret.webp') }}" width="760" height="1362" alt="Carmen Demlová" loading="lazy"></div>
+  <div class="portret">{{ img('carmen-portret.jpg', 'Carmen Demlová s fotoaparátem', '(min-width: 1000px) 560px, 92vw') }}</div>
   <div class="omne-text"><h2><strong>Carmen Demlová</strong> – realitní fotografka v Ostravě a okolí</h2>
     {% for o in t.omne %}<p>{{ o }}</p>{% if loop.index == 3 %}<div class="rada n2">{{ m.foto(['carmen-poust.jpg', 0.667, 'Carmen Demlová v uniformě letecké společnosti v poušti'], '(min-width: 1000px) 340px, 46vw') }}{{ m.foto(['carmen-tenis.jpg', 0.667, 'Tenisový kurt v Abú Dhabí'], '(min-width: 1000px) 340px, 46vw') }}</div>{% endif %}{% endfor %}
   </div>

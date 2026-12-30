@@ -1,30 +1,30 @@
 {
-"fotografie":[
- [["loft-jidelna.jpg",1.5,"Tmavý loft s jídelním stolem a oranžovou sedačkou"],["umyvadlo-kulate-zrcadlo.jpg",0.667,"Umyvadlo na dřevěné skříňce pod kulatým podsvíceným zrcadlem"]],
- [["bazen.jpg",1.5,"Venkovní bazén u rodinného domu"],["podkrovi-tramy.jpg",1.5,"Podkrovní kuchyň s přiznanými trámy"],["koupelna-vana.jpg",1.5,"Šedá koupelna s volně stojící vanou"]],
- [["koupelna-hexagon.jpg",0.667,"Koupelna se šestihrannými obklady"],["kuchyn-mramor.jpg",1.5,"Tmavá kuchyň s mramorovým ostrůvkem"],["sedacka-horcicova.jpg",1.5,"Obývací pokoj s hořčičnou sedačkou"]],
- [["dum-zahrada.jpg",1.5,"Moderní dům s velkou zahradou"],["jidelna-svetla.jpg",1.5,"Světlá jídelna s černým stolem propojená s kuchyní"]]
-],
-"dron":[
- [["dron-mesto.jpg",1.333,"Historické centrum města z výšky při západu slunce"],["dron-obrys.jpg",1.333,"Rodinný dům s barevně vyznačeným pozemkem"]],
- [["dron-pozemky.jpg",1.333,"Pozemky na prodej s vyznačenými výměrami"],["dron-1476.jpg",1.333,"Dům s vyznačenou výměrou pozemku 1476 m²"],["dron-celadna.jpg",1.333,"Čeladná z výšky s popiskem lokality"],["dron-1100.jpg",0.75,"Pozemek s vyznačenou výměrou 1100 m²"]]
-],
-"staging":[
- [["staging-loznice-terakota.jpg",1.5,"Ložnice s terakotovou postelí a přehozem"],["staging-loznice-modra.jpg",0.667,"Ložnice s tyrkysovou dekou a snídaňovým podnosem"]],
- [["staging-detsky.jpg",1.5,"Dětský pokoj s postýlkou a medvídkem"],["staging-loznice-zelena.jpg",1.5,"Postel se zelenou dekou a polštáři"],["staging-sekt.jpg",1.5,"Detail podnosu se sektem a skleničkami"]]
-],
-"airbnb":[
- [["airbnb-koupelna-drevo.jpg",0.667,"Koupelna s kulatým zrcadlem a dřevěnou skříňkou"],["airbnb-kvetiny.jpg",0.667,"Váza s růžovými květinami na stolku"],["airbnb-ovalne-zrcadlo.jpg",0.667,"Oválné podsvícené zrcadlo nad kamenným umyvadlem"],["airbnb-detail-trava.jpg",0.667,"Detail koupelny s pampovou trávou"]],
- [["airbnb-loznice-zluta.jpg",1.5,"Hotelový pokoj se žlutými závěsy a polštáři"],["airbnb-obyvak-bily.jpg",1.5,"Světlý obývací pokoj s oblou sedačkou"]],
- [["airbnb-polstare.jpg",1.5,"Detail postele se žlutými polštáři a lampičkou"],["airbnb-obyvak-cihlova.jpg",1.5,"Obývací pokoj s cihlovou sedačkou"],["airbnb-vana-detail.jpg",1.5,"Vana s podnosem, ručníkem a kosmetikou"]]
-],
-"pary":[
- {"co":"Kuchyň","pred":"viz-kuchyn-pred.jpg","po":"viz-kuchyn-po.jpg","typ":"Vizualizace rekonstrukce"},
- {"co":"Prázdná místnost","pred":"vhs-1-pred.jpg","po":"vhs-1-po.jpg","typ":"Virtuální nábytek"},
- {"co":"Obývací pokoj","pred":"viz-obyvak-pred.jpg","po":"viz-obyvak-po.jpg","typ":"Vizualizace rekonstrukce"},
- {"co":"Koupelna s vanou","pred":"viz-koupelna-pred.jpg","po":"viz-koupelna-po.jpg","typ":"Vizualizace rekonstrukce"},
- {"co":"Pracovna","pred":"viz-pracovna-pred.jpg","po":"viz-pracovna-po.jpg","typ":"Vizualizace rekonstrukce"},
- {"co":"Pokoj","pred":"viz-pokoj-pred.jpg","po":"viz-pokoj-po.jpg","typ":"Vizualizace rekonstrukce"},
- {"co":"Bílá kuchyň","pred":"viz-kuchyn2-pred.jpg","po":"viz-kuchyn2-po.jpg","typ":"Vizualizace rekonstrukce"},
- {"co":"Prázdný pokoj","pred":"vhs-2-pred.jpg","po":"vhs-2-po.jpg","typ":"Virtuální nábytek"}
-]}
+ "fotografie": [
+  [["loft-jidelna.jpg",1.5,"Tmavý loft s jídelním stolem a oranžovou sedačkou"],["umyvadlo-kulate-zrcadlo.jpg",0.667,"Umyvadlo na dřevěné skříňce pod kulatým podsvíceným zrcadlem"]],
+  [["bazen.jpg",1.5,"Venkovní bazén u rodinného domu"],["kuchyn-cdp03825.jpg",1.5,"Tmavá kuchyň s dřevěným ostrůvkem a barovou židlí"],["koupelna-vana.jpg",1.5,"Šedá koupelna s volně stojící vanou"]],
+  [["koupelna-hexagon.jpg",0.667,"Koupelna se šestihrannými obklady"],["kuchyn-mramor.jpg",1.5,"Tmavá kuchyň s mramorovým ostrůvkem"],["sedacka-horcicova.jpg",1.5,"Obývací pokoj s hořčičnou sedačkou"]],
+  [["dum-zahrada.jpg",1.5,"Moderní dům s velkou zahradou"],["jidelna-svetla.jpg",1.5,"Světlá jídelna s černým stolem propojená s kuchyní"]],
+  [["kuchyn-bily-ostruvek.jpg",1.5,"Kuchyň s bílým ostrůvkem a koženými barovými židlemi"],["koupelna-kulate-zrcadlo.jpg",1.5,"Šedá koupelna s vanou a kulatým zrcadlem"],["dum-bazen-cernobily.jpg",1.5,"Dům se zastřešeným bazénem, barevná zahrada na černobílém pozadí"]],
+  [["loznice-tmava.jpg",1.5,"Ložnice s tmavým stropem a velkým oknem"],["kuchyn-cernobila.jpg",1.5,"Úzká kuchyň v černé a bílé"],["dum-kvetiny.jpg",1.5,"Bílý přízemní dům se zahradou"]],
+  [["kuchyn-ostruvek-cerny.jpg",1.502,"Kuchyň s antracitovým ostrůvkem a dřevěnou deskou"],["pokoj-zlute-kreslo.jpg",1.5,"Pokoj se žlutým křeslem a postelí"],["koupelna-cerny-obklad.jpg",1.5,"Koupelna s vanou a černým obkladem"],["zahrada-hortenzie.jpg",1.5,"Kvetoucí zahrada s domem v pozadí"]],
+  [["loft-sedacka.jpg",1.5,"Obývací část loftu s oranžovou sedačkou a výhledem"],["koupelna-bezova.jpg",1.5,"Béžová koupelna s vanou a podsvíceným zrcadlem"],["kuchyn-jablka.jpg",1.5,"Světlá dřevěná kuchyň s mísou jablek na stole"]],
+  [["podkrovi-tramy.jpg",1.5,"Podkrovní kuchyň s přiznanými trámy"],["umyvadlo-detail.jpg",1.5,"Detail umyvadla se svíčkou a ručníky"],["kuchyn-krb.jpg",1.5,"Bílý kuchyňský ostrůvek a obývací pokoj s krbem"]],
+  [["kuchyn-mramor-detail.jpg",1.5,"Mramorový ostrůvek v tmavé kuchyni"],["koupelna-podsvicena.jpg",1.5,"Koupelna s podsvíceným kulatým zrcadlem"],["obyvak-detail.jpg",1.5,"Detail obývacího pokoje se svíčkou a knihami"],["kuchyn-rohova.jpg",1.5,"Rohová kuchyň v černé a dřevěné"]]],
+ "dron": [
+  [["dron-mesto.jpg",1.333,"Historické centrum města z výšky při západu slunce"],["dron-obrys.jpg",1.333,"Rodinný dům s barevně vyznačeným pozemkem"]],
+  [["dron-pozemky.jpg",1.333,"Pozemky na prodej s vyznačenými výměrami"],["dron-dji0914.jpg",1.333,"Dům s bazénem a vyznačenou výměrou pozemku 1476 m²"],["dron-celadna.jpg",1.333,"Čeladná z výšky s popiskem lokality"],["dron-1100.jpg",0.75,"Pozemek s vyznačenou výměrou 1100 m²"]],
+  [["dron-rychvald.jpg",1.333,"Bytový dům v Rychvaldu při západu slunce s vyznačeným bytem"],["dron-byt-tyrsova.jpg",1.333,"Byt na prodej vyznačený v centru města"],["dron-havirov.jpg",1.333,"Rodinný dům na prodej, okolí Havířova"]],
+  [["dron-baska.jpg",1.333,"Chata v Bašce s vyznačenou polohou"],["dron-dum-zima.jpg",1.333,"Rodinný dům v zimě s vyznačeným pozemkem 1006 m²"],["dron-chata-kopec.jpg",1.333,"Chata na prodej s popiskem Vaňkův kopec"]],
+  [["dron-byt-noc.jpg",1.333,"Byt v městské zástavbě zvýrazněný na ztmaveném pozadí"],["dron-1661.jpg",1.333,"Rodinný dům na prodej s pozemkem 1661 m²"],["dron-246.jpg",1.333,"Zahrada s chatkou shora, výměra 246 m²"],["dron-ema.jpg",1.333,"Bytový dům Ema zvýrazněný v okolní zástavbě"]],
+  [["dron-1598.jpg",1.333,"Rodinný dům s vyznačeným pozemkem 1598 m²"],["dron-ostrava-vecer.jpg",1.333,"Město z výšky po setmění"],["dron-dum-cernobily.jpg",1.333,"Rodinný dům zvýrazněný barvou na černobílém snímku"]],
+  [["dron-680.jpg",1.333,"Chata na prodej s vyznačenou výměrou 680 m²"],["dron-byt-sidliste.jpg",1.333,"Byt na prodej vyznačený v panelovém domě"],["dron-1006-shora.jpg",1.333,"Pozemek 1006 m² přímo shora"]],
+  [["dron-dum-noc.jpg",1.5,"Část rodinného domu na prodej zvýrazněná v noci"],["dron-lara-spa.jpg",1.333,"Hotel v Čeladné zvýrazněný barvou na černobílém snímku"],["dron-1661-tmavy.jpg",1.333,"Pozemek 1661 m² zvýrazněný na ztmaveném pozadí"],["dron-1006-zima.jpg",1.333,"Zasněžený pozemek 1006 m² s rodinným domem"]]],
+ "staging": [
+  [["staging-loznice-terakota.jpg",1.5,"Ložnice s terakotovou postelí a přehozem"],["staging-loznice-modra.jpg",0.667,"Ložnice s tyrkysovou dekou a snídaňovým podnosem"]],
+  [["staging-detsky.jpg",1.5,"Dětský pokoj s postýlkou a medvídkem"],["staging-loznice-zelena.jpg",1.5,"Postel se zelenou dekou a polštáři"],["staging-sekt.jpg",1.5,"Detail podnosu se sektem a skleničkami"]]],
+ "airbnb": [
+  [["airbnb-koupelna-drevo.jpg",0.667,"Koupelna s kulatým zrcadlem a dřevěnou skříňkou"],["airbnb-kvetiny.jpg",0.667,"Váza s růžovými květinami na stolku"],["airbnb-ovalne-zrcadlo.jpg",0.667,"Oválné podsvícené zrcadlo nad kamenným umyvadlem"],["airbnb-detail-trava.jpg",0.667,"Detail koupelny s pampovou trávou"]],
+  [["airbnb-loznice-zluta.jpg",1.5,"Hotelový pokoj se žlutými závěsy a polštáři"],["airbnb-obyvak-bily.jpg",1.5,"Světlý obývací pokoj s oblou sedačkou"]],
+  [["airbnb-polstare.jpg",1.5,"Detail postele se žlutými polštáři a lampičkou"],["airbnb-obyvak-cihlova.jpg",1.5,"Obývací pokoj s cihlovou sedačkou"],["airbnb-vana-detail.jpg",1.5,"Vana s podnosem, ručníkem a kosmetikou"]]],
+ "pary": [{"co": "Kuchyň", "pred": "viz-kuchyn-pred.jpg", "po": "viz-kuchyn-po.jpg", "typ": "Vizualizace rekonstrukce"}, {"co": "Prázdná místnost", "pred": "vhs-1-pred.jpg", "po": "vhs-1-po.jpg", "typ": "Virtuální nábytek"}, {"co": "Obývací pokoj", "pred": "viz-obyvak-pred.jpg", "po": "viz-obyvak-po.jpg", "typ": "Vizualizace rekonstrukce"}, {"co": "Koupelna s vanou", "pred": "viz-koupelna-pred.jpg", "po": "viz-koupelna-po.jpg", "typ": "Vizualizace rekonstrukce"}, {"co": "Pracovna", "pred": "viz-pracovna-pred.jpg", "po": "viz-pracovna-po.jpg", "typ": "Vizualizace rekonstrukce"}, {"co": "Pokoj", "pred": "viz-pokoj-pred.jpg", "po": "viz-pokoj-po.jpg", "typ": "Vizualizace rekonstrukce"}, {"co": "Bílá kuchyň", "pred": "viz-kuchyn2-pred.jpg", "po": "viz-kuchyn2-po.jpg", "typ": "Vizualizace rekonstrukce"}, {"co": "Prázdný pokoj", "pred": "vhs-2-pred.jpg", "po": "vhs-2-po.jpg", "typ": "Virtuální nábytek"}]
+}

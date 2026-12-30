@@ -66,6 +66,12 @@
     sr.querySelector('.cele-video').addEventListener('click', function () { otevriVideo(snimky[kde].dataset.cele, snimky[kde].dataset.nazev); });
   }
 
+  // dlouhé galerie na telefonu
+  document.querySelectorAll('.album-vice').forEach(function (b) {
+    b.parentNode.classList.add('zkracene');
+    b.addEventListener('click', function () { b.parentNode.classList.remove('zkracene'); });
+  });
+
   // prohlížeč fotek a videí
   var dlg = document.querySelector('.prohlizec');
   if (dlg) {
