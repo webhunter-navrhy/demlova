@@ -3,7 +3,7 @@
  "popis":"Realitní fotografka Carmen Demlová, Ostrava a Moravskoslezský kraj: fotografie nemovitostí, dynamická videa, dron, home staging a AI vizualizace.",
  "navrh":true,"domena":"","og_image":"dum-pri-zapadu.jpg","logo":"logo-bile.png","theme_color":"#10261E","typ":"LocalBusiness","ico":"",
  "kontakt":{"email":"carmen.demlova89@gmail.com","telefon":"+420 725 952 413","adresa":{"ulice":"","psc":"","mesto":"Ostrava","zeme":"CZ"}},
- "oteviraci_doba":[],"sameas":["https://www.instagram.com/carmen_realitni_fotografka/"],"cenove_rozpeti":"",
+ "oteviraci_doba":[],"sameas":["https://www.instagram.com/carmen_realitni_fotografka/","https://www.facebook.com/share/19XVsJS6Mg/?mibextid=wwXIfr"],"cenove_rozpeti":"",
  "formular":{"endpoint":"","demo":true,"predmet":"Poptávka z webu"},
  "nav":[{"text":"Home","href":"#home"},{"text":"Služby","href":"#sluzby"},{"text":"Galerie","href":"#galerie"},{"text":"Prodej nemovitostí","href":"#prodej"},{"text":"O mně","href":"#o-mne"}]
 }

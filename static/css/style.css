@@ -19,7 +19,7 @@ h2 { font-size: clamp(2.1rem, 1.4rem + 2.9vw, 4rem); }
 h3 { font-size: clamp(1.45rem, 1.15rem + 1.25vw, 2.3rem); }
 :focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
 .wrap { width: min(100% - 2 * var(--gutter), 84rem); margin-inline: auto; }
-.sekce { padding-block: clamp(5.5rem, 11vw, 10rem); }
+.sekce { padding-block: clamp(3.5rem, 5.6vw, 5.25rem); }
 .tmava { background: var(--zelena); color: var(--bila); }
 .bezova { background: var(--pisek); }
 .skip { position: absolute; left: 1rem; top: -4rem; background: var(--bila); color: var(--cerna); padding: .7rem 1rem; z-index: 100; }
@@ -46,7 +46,7 @@ h3 { font-size: clamp(1.45rem, 1.15rem + 1.25vw, 2.3rem); }
 .burger { display: none; }
 
 /* úvod */
-.hero { background: var(--zelena); color: var(--bila); padding-block: clamp(1.5rem, 2.6vw, 2.6rem) clamp(3.5rem, 6vw, 5.5rem); }
+.hero { background: var(--zelena); color: var(--bila); padding-block: clamp(1.5rem, 2.6vw, 2.6rem) clamp(2.25rem, 3.4vw, 3.25rem); }
 .hero .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(2rem, 4.5vw, 5rem); align-items: center; }
 .hero-text { display: grid; gap: 1.6rem; }
 .hero-nad { font-weight: 500; color: var(--bezova); }
@@ -68,14 +68,14 @@ h3 { font-size: clamp(1.45rem, 1.15rem + 1.25vw, 2.3rem); }
 .stoji .pauza span::after { left: 12px; top: 9.5px; width: 0; height: 0; background: none; border-left: 11px solid #fff; border-block: 6.5px solid transparent; }
 
 /* služby */
-.sluzby h2 { margin-bottom: clamp(2rem, 4vw, 3.5rem); }
+.sluzby h2 { margin-bottom: clamp(1.4rem, 2.2vw, 2rem); }
 .sluzby li { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 4fr) minmax(0, 4fr); gap: clamp(1.5rem, 4vw, 4.5rem); align-items: center; padding-block: clamp(1.4rem, 2.4vw, 2.2rem); border-top: 1px solid rgb(25 25 25 / .22); }
 .sluzby h3 { font-weight: 600; hyphens: manual; }
 .sluzby .ukazka { justify-self: end; width: 100%; }
 .sluzby .smycka { width: 62%; margin-left: auto; }
 
 /* videa */
-.videa-uvod { display: grid; grid-template-columns: 7fr 5fr; gap: 2rem clamp(2rem, 5vw, 5rem); align-items: end; margin-bottom: clamp(2.5rem, 5vw, 4.5rem); }
+.videa-uvod { display: grid; grid-template-columns: 7fr 5fr; gap: 2rem clamp(2rem, 5vw, 5rem); align-items: end; margin-bottom: clamp(1.8rem, 3vw, 2.75rem); }
 .videa-telo { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: clamp(2rem, 5vw, 5rem); align-items: center; }
 .smycky { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--mezera); }
 figcaption { font-size: .92rem; padding-top: .6rem; }
@@ -83,7 +83,7 @@ figcaption { font-size: .92rem; padding-top: .6rem; }
 dt { font-weight: 700; font-size: 1.12rem; line-height: 1.35; margin-bottom: .35rem; }
 
 /* na výšku vs. na šířku */
-.format header { display: grid; gap: 1.1rem; max-width: 56rem; margin-bottom: clamp(2.5rem, 5vw, 4.5rem); }
+.format header { display: grid; gap: 1.1rem; max-width: 56rem; margin-bottom: clamp(1.8rem, 3vw, 2.75rem); }
 .format header p:last-child { max-width: 46rem; }
 .format-nad { font-weight: 600; }
 .srovnani { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 21rem) minmax(0, 1fr); gap: clamp(2rem, 5vw, 5.5rem); align-items: center; }
@@ -113,7 +113,7 @@ dt { font-weight: 700; font-size: 1.12rem; line-height: 1.35; margin-bottom: .35
 .tecky .je { background: var(--zelena); }
 
 /* galerie */
-.galerie-uvod { display: grid; gap: 1.2rem; margin-bottom: clamp(3.5rem, 7vw, 6rem); }
+.galerie-uvod { display: grid; gap: 1.2rem; margin-bottom: clamp(2rem, 3.4vw, 3rem); }
 .galerie-uvod nav { display: flex; flex-wrap: wrap; gap: 0 1.8rem; }
 .galerie-uvod nav a { display: inline-flex; align-items: center; min-height: 44px; }
 .cast-nadpis { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .6rem 2rem; margin-bottom: clamp(1.4rem, 2.6vw, 2.2rem); }
@@ -134,7 +134,7 @@ dt { font-weight: 700; font-size: 1.12rem; line-height: 1.35; margin-bottom: .35
 .pary b { margin-right: .5rem; }
 
 /* spolupráce */
-.spoluprace h2 { max-width: 20em; margin-bottom: clamp(2.2rem, 4.5vw, 4rem); }
+.spoluprace h2 { max-width: 20em; margin-bottom: clamp(1.8rem, 3vw, 2.6rem); }
 .spoluprace h2 strong { display: block; }
 .spoluprace ol { display: flex; gap: clamp(1rem, 2.4vw, 2.2rem); margin-bottom: 3rem; }
 .spoluprace li { flex: 1 1 0; min-width: 0; }
@@ -162,11 +162,16 @@ dt { font-weight: 700; font-size: 1.12rem; line-height: 1.35; margin-bottom: .35
 .omne-text .rada { margin-block: 1.2rem; }
 
 /* reference */
-.reference-uvod { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .5rem 2rem; margin-bottom: clamp(2rem, 4vw, 3.5rem); }
-.reference-uvod p strong { font-size: 2.4rem; font-weight: 300; margin-right: .5rem; color: var(--bezova); }
-.citace { display: grid; grid-template-columns: 7fr 5fr; gap: clamp(2.2rem, 5vw, 5rem); margin-bottom: 3rem; }
-.citace blockquote:first-child { grid-row: span 2; font-size: clamp(1.2rem, 1rem + .95vw, 1.75rem); font-weight: 300; line-height: 1.5; }
-.citace footer { margin-top: 1.1rem; font-weight: 700; font-size: 1.05rem; color: var(--bezova); }
+.reference-uvod { display: grid; justify-items: center; gap: .7rem; text-align: center; margin-bottom: clamp(1.8rem, 3vw, 2.6rem); }
+.reference-uvod p { font-size: 1.2rem; }
+.hvezdy { display: flex; gap: .55rem; }
+.hvezdy svg { width: clamp(2rem, 3vw, 2.6rem); height: auto; fill: #D8C3A0; }
+.reference-uvod p strong { font-weight: 700; margin-right: .25rem; }
+.citace { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 1.8vw, 1.6rem); margin-bottom: 2.2rem; }
+.citace blockquote { display: flex; flex-direction: column; background: #F1EADF; color: var(--cerna); padding: clamp(1.4rem, 2.2vw, 2rem); border-radius: 10px; }
+.reference .wrap > p { text-align: center; }
+.citace footer { margin-top: auto; font-weight: 700; font-size: 1.05rem; }
+.citace footer::before { content: ""; display: block; height: 1px; background: var(--bezova); margin: 1.3rem 0 1rem; }
 
 /* kontakt */
 .kontakt { background: var(--bezova); }
@@ -191,9 +196,16 @@ dt { font-weight: 700; font-size: 1.12rem; line-height: 1.35; margin-bottom: .35
 .formular-stav:empty { display: none; }
 
 /* patička a textové stránky */
-.paticka { background: var(--zelena); color: var(--bila); padding-block: clamp(3rem, 6vw, 5rem) 2rem; }
+.paticka { background: var(--zelena); color: var(--bila); padding-block: clamp(2.5rem, 4vw, 3.5rem) 1.5rem; }
+.paticka-sloupce { width: 100%; display: grid; grid-template-columns: 5fr 4fr 3fr; }
+.paticka-sloupce > div { display: grid; align-content: start; justify-items: start; gap: .35rem; }
+.paticka-sloupce > div + div { border-left: 1px solid rgb(250 249 246 / .25); padding-left: clamp(1.5rem, 4vw, 4rem); }
+.paticka-sloupce img { margin-bottom: .6rem; }
+.paticka-sloupce a { gap: .85rem; }
+.paticka-sloupce svg { flex: none; }
+.paticka-nadpis { color: #D8C3A0; font-weight: 700; font-size: 1.15rem; }
 .paticka .wrap { display: grid; gap: 1rem; justify-items: start; }
-.paticka-odkazy, .paticka-dole { display: flex; flex-wrap: wrap; align-items: center; gap: 0 2rem; }
+.paticka-dole { display: flex; flex-wrap: wrap; align-items: center; gap: 0 2rem; }
 .paticka-dole { width: 100%; justify-content: space-between; margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid rgb(250 249 246 / .25); font-size: .92rem; }
 .text .wrap { max-width: 46rem; display: grid; gap: 1.1rem; }
 .text h1 { font-size: clamp(2rem, 1.4rem + 2.4vw, 3.2rem); margin-bottom: 1rem; }
@@ -226,7 +238,6 @@ dt { font-weight: 700; font-size: 1.12rem; line-height: 1.35; margin-bottom: .35
   .hlavicka nav a:not(.tlacitko) { min-height: 56px; border-bottom: 1px solid rgb(250 249 246 / .2); }
   .hlavicka nav .tlacitko { margin-top: 1.4rem; min-height: 52px; }
   .videa-uvod, .videa-telo, .omne .wrap, .kontakt .wrap, .citace { grid-template-columns: 1fr; }
-  .citace blockquote:first-child { grid-row: auto; }
   .videa dl { grid-template-columns: 1fr 1fr; }
   .portret { position: static; height: auto; }
   .portret img { height: auto; max-height: 44rem; aspect-ratio: 4 / 5; }
@@ -264,4 +275,8 @@ dt { font-weight: 700; font-size: 1.12rem; line-height: 1.35; margin-bottom: .35
 @media (max-width: 720px) {
   .album.zkracene .rada:nth-child(n+5) { display: none; }
   .album.zkracene .album-vice { display: block; margin-top: .6rem; justify-self: start; }
+}
+@media (max-width: 720px) {
+  .paticka-sloupce { grid-template-columns: 1fr; gap: 1.6rem; }
+  .paticka-sloupce > div + div { border-left: 0; padding-left: 0; }
 }

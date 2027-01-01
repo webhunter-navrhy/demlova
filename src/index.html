@@ -21,7 +21,7 @@
   </div>
 </div></section>
 
-<section class="sekce sluzby" id="sluzby"><div class="wrap">
+<section class="sekce bezova sluzby" id="sluzby"><div class="wrap">
   <h2>Služby</h2>
   <ul role="list">{% for s in data.sluzby %}
     <li><h3>{{ s.nazev }}</h3>
@@ -93,19 +93,19 @@
 <section class="sekce omne" id="o-mne"><div class="wrap">
   <div class="portret">{{ img('carmen-portret.jpg', 'Carmen Demlová s fotoaparátem', '(min-width: 1000px) 560px, 92vw') }}</div>
   <div class="omne-text"><h2><strong>Carmen Demlová</strong> – realitní fotografka v Ostravě a okolí</h2>
-    {% for o in t.omne %}<p>{{ o }}</p>{% if loop.index == 3 %}<div class="rada n2">{{ m.foto(['carmen-poust.jpg', 0.667, 'Carmen Demlová v uniformě letecké společnosti v poušti'], '(min-width: 1000px) 340px, 46vw') }}{{ m.foto(['carmen-tenis.jpg', 0.667, 'Tenisový kurt v Abú Dhabí'], '(min-width: 1000px) 340px, 46vw') }}</div>{% endif %}{% endfor %}
+    {% for o in t.omne %}<p>{{ o|safe }}</p>{% if loop.index == 3 %}<div class="rada n2">{{ m.foto(['carmen-poust.jpg', 0.667, 'Carmen Demlová v uniformě letecké společnosti v poušti'], '(min-width: 1000px) 340px, 46vw') }}{{ m.foto(['carmen-tenis.jpg', 0.667, 'Tenisový kurt v Abú Dhabí'], '(min-width: 1000px) 340px, 46vw') }}</div>{% endif %}{% endfor %}
   </div>
 </div></section>
 
 <section class="sekce tmava reference" id="reference"><div class="wrap">
-  <div class="reference-uvod"><h2>Reference</h2><p><strong>5,0</strong> hodnocení na Googlu</p></div>
+  <div class="reference-uvod"><h2>Reference</h2><div class="hvezdy" role="img" aria-label="5 z 5 hvězdiček">{% for _ in range(5) %}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></svg>{% endfor %}</div><p><strong>5,0</strong> hodnocení na Googlu</p></div>
   <div class="citace">{% for r in data.reference %}<blockquote><p>{{ r.text }}</p><footer>{{ r.jmeno }}</footer></blockquote>{% endfor %}</div>
   <p><a class="tlacitko obrys" href="https://maps.app.goo.gl/L5wGYGJBYfKuF4Bn6" rel="noopener">Zobrazit všechny recenze na Googlu</a></p>
 </div></section>
 
 <section class="sekce kontakt" id="kontakt"><div class="wrap">
   <div class="kontakt-text"><h2>Napište mi</h2><p>Máte v plánu focení, natáčení videa, dronové záběry, home staging nebo jiný projekt? Pojďme společně probrat vaše představy.</p>
-    <p class="kontakt-odkazy"><a href="tel:{{ site.kontakt.telefon|replace(' ', '') }}">{{ site.kontakt.telefon }}</a><a href="mailto:{{ site.kontakt.email }}">{{ site.kontakt.email }}</a><a href="{{ site.sameas[0] }}" rel="noopener">Instagram @carmen_realitni_fotografka</a><span>Facebook: Carmen realitní fotografka</span></p>
+    <p class="kontakt-odkazy"><a href="tel:{{ site.kontakt.telefon|replace(' ', '') }}">{{ site.kontakt.telefon }}</a><a href="mailto:{{ site.kontakt.email }}">{{ site.kontakt.email }}</a><a href="{{ site.sameas[0] }}" rel="noopener">Instagram @carmen_realitni_fotografka</a><a href="{{ site.sameas[1] }}" rel="noopener">Facebook Carmen realitní fotografka</a></p>
     {{ img('carmen-kuchyn.jpg', 'Carmen Demlová s fotoaparátem v kuchyni', '(min-width: 1000px) 420px, 92vw') }}</div>
   {% include "_formular.html" %}
 </div></section>
